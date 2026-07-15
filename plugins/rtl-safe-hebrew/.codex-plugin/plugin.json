@@ -1,0 +1,36 @@
+{
+  "name": "rtl-safe-hebrew",
+  "version": "1.0.0",
+  "description": "Readable Hebrew and RTL replies with stable English terms, paths, commands, punctuation, and Markdown.",
+  "author": {
+    "name": "Hershi Rosenfeld",
+    "url": "https://github.com/HershyRozenfeld"
+  },
+  "homepage": "https://github.com/HershyRozenfeld/rtl-safe-hebrew#readme",
+  "repository": "https://github.com/HershyRozenfeld/rtl-safe-hebrew",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "hebrew",
+    "rtl",
+    "bidi",
+    "unicode"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "RTL-Safe Hebrew",
+    "shortDescription": "Stable Hebrew replies with English terms",
+    "longDescription": "Keeps Hebrew replies readable when they include English product names, technical terms, code identifiers, file paths, commands, numbers, punctuation, and Markdown.",
+    "developerName": "Hershi Rosenfeld",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Answer in Hebrew with English technical terms.",
+      "Format this mixed Hebrew-English reply for RTL.",
+      "Fix the direction of this Hebrew technical text."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

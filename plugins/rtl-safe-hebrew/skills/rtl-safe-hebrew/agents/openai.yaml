@@ -1,0 +1,7 @@
+interface:
+  display_name: "RTL Safe Hebrew"
+  short_description: "Stable Hebrew replies with English terms"
+  default_prompt: "Use $rtl-safe-hebrew to answer in Hebrew with English technical terms without breaking text direction."
+
+policy:
+  allow_implicit_invocation: true
