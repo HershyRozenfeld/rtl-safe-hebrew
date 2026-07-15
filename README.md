@@ -10,7 +10,22 @@ A small, open-source Codex skill that keeps Hebrew and other right-to-left repli
 
 Mixed Hebrew-English technical writing can become visually scrambled because Hebrew is right-to-left, English is left-to-right, and punctuation is directionally neutral. This skill gives Codex practical formatting rules for stable, readable output without wrapping the answer in HTML.
 
+## Requirements
+
+- A recent [Codex CLI](https://developers.openai.com/codex/cli/) release with plugin support
+- Network access to GitHub
+
+Confirm that your Codex CLI supports plugins:
+
+```bash
+codex plugin --help
+```
+
+If that command is unavailable, install or update Codex CLI using the official guide linked above.
+
 ## Install
+
+Run these commands in a regular system terminal, such as PowerShell, Windows Terminal, Terminal on macOS, or a Linux shell. You can run them from any directory; you do not need to clone this repository. Do not paste them into the Codex chat composer.
 
 Add this repository as a Codex plugin marketplace:
 
@@ -24,7 +39,16 @@ Install the plugin:
 codex plugin add rtl-safe-hebrew@rtl-safe-hebrew
 ```
 
-Start a new Codex task after installation so the skill is available.
+Verify that the plugin is installed and enabled:
+
+```bash
+codex plugin list --marketplace rtl-safe-hebrew
+```
+
+If the ChatGPT desktop app is already open, restart it. Then start a new Codex task so the plugin and its skill are loaded.
+
+> [!NOTE]
+> Workspace or organization policy may block third-party marketplace sources. If the marketplace command is denied by policy, contact your workspace administrator.
 
 ## Use
 
@@ -86,6 +110,10 @@ This is a community project and is not an official OpenAI project.
 
 סקיל פתוח ל־Codex שמסדר תשובות בעברית כאשר הן כוללות מונחים טכניים באנגלית, שמות מוצרים, נתיבי קבצים, פקודות, קוד, מספרים וסימני פיסוק.
 
-להתקנה, הוסיפו את המאגר כשוק תוספים ולאחר מכן התקינו את התוסף באמצעות שתי הפקודות שבחלק <span dir="ltr">Install</span> למעלה. לאחר ההתקנה פתחו משימה חדשה ב־Codex.
+נדרשת גרסה עדכנית של Codex CLI שתומכת בפקודת <span dir="ltr">codex plugin</span> וכן גישה ל־GitHub.
+
+את הפקודות שבחלק <span dir="ltr">Install</span> יש להריץ במסוף רגיל, כגון PowerShell או Windows Terminal במערכת Windows, או Terminal במערכות macOS ו־Linux. אפשר להריץ אותן מכל תיקייה ואין צורך לשכפל את המאגר.
+
+לאחר ההתקנה, הפעילו מחדש את אפליקציית ChatGPT אם היא כבר פתוחה, ואז פתחו משימת Codex חדשה כדי שהסקיל ייטען.
 
 </div>
