@@ -4,10 +4,10 @@
   "description": "Readable Hebrew and RTL replies with stable English terms, paths, commands, punctuation, and Markdown.",
   "author": {
     "name": "Hershi Rosenfeld",
-    "url": "https://github.com/HershyRozenfeld"
+    "url": "https://github.com/HershiRosenfeld"
   },
-  "homepage": "https://github.com/HershyRozenfeld/rtl-safe-hebrew#readme",
-  "repository": "https://github.com/HershyRozenfeld/rtl-safe-hebrew",
+  "homepage": "https://github.com/HershiRosenfeld/rtl-safe-hebrew#readme",
+  "repository": "https://github.com/HershiRosenfeld/rtl-safe-hebrew",
   "license": "MIT",
   "keywords": [
     "codex",

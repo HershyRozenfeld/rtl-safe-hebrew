@@ -15,7 +15,7 @@ Mixed Hebrew-English technical writing can become visually scrambled because Heb
 Add this repository as a Codex plugin marketplace:
 
 ```bash
-codex plugin marketplace add HershyRozenfeld/rtl-safe-hebrew
+codex plugin marketplace add HershiRosenfeld/rtl-safe-hebrew
 ```
 
 Install the plugin:
@@ -89,4 +89,3 @@ This is a community project and is not an official OpenAI project.
 להתקנה, הוסיפו את המאגר כשוק תוספים ולאחר מכן התקינו את התוסף באמצעות שתי הפקודות שבחלק <span dir="ltr">Install</span> למעלה. לאחר ההתקנה פתחו משימה חדשה ב־Codex.
 
 </div>
-
